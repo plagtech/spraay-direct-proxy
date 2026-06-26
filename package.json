@@ -1,0 +1,46 @@
+{
+  "name": "@plagtech/spraay-direct",
+  "version": "1.0.0",
+  "description": "Instant USDC payouts for GPU operators — connect your GPU to Spraay's x402 gateway and get paid every job",
+  "main": "dist/index.js",
+  "bin": {
+    "spraay-direct": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/proxy.ts",
+    "start": "node dist/proxy.js",
+    "cli": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "gpu",
+    "usdc",
+    "x402",
+    "inference",
+    "ai",
+    "base",
+    "batch-payments",
+    "spraay"
+  ],
+  "author": "plagtech",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/plagtech/spraay-direct-proxy"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ethers": "^6.11.0",
+    "dotenv": "^16.4.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.0",
+    "node-fetch": "^3.3.2",
+    "ora": "^7.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
