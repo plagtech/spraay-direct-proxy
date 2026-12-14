@@ -15,13 +15,15 @@ Spraay Direct connects your GPU to AI agents who pay in USDC on Base the moment 
 
 | | Vast.ai | RunPod | Salad | **Spraay Direct** |
 |--|---------|--------|-------|-------------------|
-| **Payout timing** | Every 2 weeks | Platform credits | Gift card balance | **Every job (~2 sec)** |
-| **Payout method** | PayPal / Wise | RunPod credits | Gift cards / crypto | **USDC on Base** |
+| **Payout timing** | Every 2 weeks | Platform credits | Accrues in Salad Balance; allow up to 24 h after submitting a PayPal transfer | **Every job (~2 sec)** |
+| **Payout method** | PayPal / Wise | RunPod credits | Storefront rewards, including [PayPal in supported countries](https://support.salad.com/rewards/redeeming-your-rewards/how-to-redeem-paypal/) and gift cards | **USDC on Base** |
 | **Platform fee** | 15-25% | Credit-based | Variable | **$0.03/job flat** |
 | **Split payouts** | ❌ | ❌ | ❌ | **✅ N wallets, 1 tx** |
 | **Minimum payout** | Threshold | N/A | Varies | **None** |
 | **Tax records** | PayPal 1099 | None | None | **On-chain (Basescan)** |
-| **Currency** | USD (fiat) | Credits | Gift cards | **USDC (stablecoin)** |
+| **Currency** | USD (fiat) | Credits | Salad Balance before redemption | **USDC (stablecoin)** |
+
+When comparing take-home earnings, check the balance price and face value of the reward available in your region before subtracting power costs. This [worked Salad earnings example](https://www.ministryofgaming.com/blog/salad-gpu-earnings) shows how to compare the Storefront balance cost with the amount delivered.
 
 ## How It Works
 
